@@ -10,7 +10,6 @@ import yaml
 REQUIRED_FIELDS = {
     "career": {"type", "employer", "employment_type", "period_start", "visibility"},
     "project": {"type", "scope", "visibility"},
-    "achievement": {"type", "project", "visibility"},
     "company": {"type", "labels"},
     "job": {"type", "company", "position", "status", "source_urls", "retrieved_at"},
     "scout": {"type", "company", "medium", "status"},
