@@ -47,10 +47,8 @@ Obsidian Vault/compass/            # 利用者が日常的に使う情報
 ├── inbox/
 ├── drafts/
 ├── profile/
-├── career/
-│   └── employers/
+├── career/                  # 職歴ノート（勤務先の情報を含む）
 ├── projects/
-├── achievements/
 ├── job-search/
 │   ├── companies/
 │   ├── jobs/
@@ -132,8 +130,8 @@ Obsidian Vault/compass/            # 利用者が日常的に使う情報
 - PDF、Word、Pages、Google Docsのエクスポート、PowerPoint、Keynote、スプレッドシート、Markdown、テキスト、HTML、画像、スクリーンショット、ZIPを対象とする。
 - テキスト抽出、表抽出、OCRを行い、職歴・プロジェクト・実績・スキル候補を作成する。
 - 初回は、少量の履歴書・職務経歴書・代表プロジェクト資料で精度を確認してから、全資料に展開する。
-- 重要な実績は独立した実績ノートとして作成し、プロジェクトノートにリンクする。
-- 実績ノートは、背景・自分の役割・行動・成果を基本項目とする。数値化できない成果も許容する。
+- 成果は独立ノートに分けず、関連するプロジェクトノートへ記録する。
+- プロジェクトノートは、背景・自分の役割・行動・成果を基本項目とする。数値化できない成果も許容する。
 - AIが抽出した職歴・実績への出典リンクは必須にしない。
 - 資料間で期間、役割、数値などが矛盾する場合は、AIが決め打ちせず利用者へ質問する。
 
@@ -144,7 +142,7 @@ Obsidian Vault/compass/            # 利用者が日常的に使う情報
 - 開発案件に限らず、継続運用、技術改善、採用、マネジメントなど、職務経歴書で実績として語れる活動をプロジェクトとして扱う。
 - 個人開発、OSS、登壇、技術記事も`projects/`で管理する。
 - スキルは個別ノートではなく、ノートのFrontmatterで`skills: [Go, AWS]`のように付与する。
-- 過去・現在の勤務先は`career/employers/`、応募候補企業は`job-search/companies/`へ分離する。
+- 過去・現在の勤務先情報は職歴ノートにまとめ、応募候補企業は`job-search/companies/`へ分離する。
 - 氏名、生年月日、住所、電話番号、メールアドレスなど履歴書用の個人情報は`profile/`に管理する。
 - 希望職種、勤務地・働き方、年収、技術、避けたい条件などの転職軸も`profile/`に管理する。
 
@@ -207,10 +205,8 @@ Obsidian Vault/compass/            # 利用者が日常的に使う情報
 | 種別 | 主な関係 | 必須ではないが代表的な属性 |
 | --- | --- | --- |
 | profile | career、applications | 基本情報、転職軸、共通面接回答 |
-| employer | career | 会社名、在籍期間、雇用形態 |
-| career | employer、projects | 役割、在籍期間、変遷 |
-| project | career／個人活動、achievements | 期間、役割、skills |
-| achievement | project | 背景、役割、行動、成果 |
+| career | projects | 会社名、在籍期間、雇用形態、役割、勤務先情報 |
+| project | career／個人活動 | 期間、役割、skills、成果 |
 | company | jobs、applications、interviews | labels、industry、研究メモ |
 | job | company、applications | 職種、年収、勤務地、技術、状態、媒体URL、評価 |
 | scout | company、job、application | 媒体、提示年収、ミッション、状態 |
@@ -237,7 +233,7 @@ Obsidian Vault/compass/            # 利用者が日常的に使う情報
 
 1. 初回実行でVault内のcompass構造と一覧ノートを作成できる。
 2. Vault外アーカイブの少量資料を入力として受け付けられる。
-3. 職歴、プロジェクト、実績、スキルのMarkdownノートを作成・更新できる。
+3. 職歴、プロジェクト、スキルのMarkdownノートを作成・更新できる。
 4. 矛盾・不明点・機密性の判断が必要な内容は利用者へ質問できる。
 5. Markdown、Frontmatter、リンク、重複候補の検査に成功する。
 6. 検査失敗時に変更を取り消せる。

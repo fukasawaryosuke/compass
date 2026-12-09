@@ -4,7 +4,6 @@ scope: professional
 period_start: ""
 period_end: ""
 career: ""
-employer: ""
 skills: []
 visibility: review
 source_refs: []
@@ -20,6 +19,6 @@ source_refs: []
 
 ## 結果
 
-## 関連実績
+## 成果・面接で話す観点
 
 ## 確認事項
